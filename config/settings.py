@@ -1,6 +1,13 @@
 from dotenv import load_dotenv
 
 from pathlib import Path
+import os
+import certifi
+
+from pathlib import Path
+from dotenv import load_dotenv
+
+os.environ.setdefault("SSL_CERT_FILE", certifi.where())
 
 load_dotenv()
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -107,6 +114,10 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
 STATIC_URL = 'static/'
+
+# User uploads (profile pictures)
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
 
 
 # Email
