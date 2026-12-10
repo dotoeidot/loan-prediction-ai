@@ -81,7 +81,7 @@ Install the following software before starting:
 
 | Software | Purpose |
 |---|---|
-| Python 3.14 | Run the Django application |
+| Python 3.12 | Run the Django application |
 | Git | Clone the repository |
 | VS Code (recommended) | Code editor and terminal |
 
@@ -170,13 +170,23 @@ This installs Django and the other dependencies required by the application, inc
 
 **Note:** There is no need to install Django or individual packages separately when the requirements file has been installed successfully.
 
-## 6. Environment Configuration
+## 6. Environment Configuration (Gmail SMTP)
 
-The project uses a `.env` file in the root directory, alongside `manage.py`, to load the email configuration.
+The application uses Gmail SMTP for email-related functionality, such as sending password-reset emails. The required email configuration is stored in a `.env` file in the project's root directory, alongside `manage.py`.
 
-The `.env` file is included in the repository, so no separate environment-variable setup should be required.
+**Important:** The `.env` file is not included in this GitHub repository to protect sensitive credentials.
 
-Django loads these settings automatically when the application starts.
+To obtain the `.env` file, please email **hrittikasaha2005@gmail.com** and request access to the environment configuration file.
+
+Once you receive the file:
+
+1. Place the `.env` file in the project's root directory, at the same level as `manage.py`.
+2. Open the project in your IDE (such as VS Code).
+3. Make sure the `.env` file is present in the project directory.
+
+The application will automatically load the required environment variables when Django starts.
+
+Once the supplied `.env` file is placed in the correct location, the Gmail SMTP configuration is ready to use. No additional SMTP configuration is required.
 
 ## 7. Set Up the Database
 
